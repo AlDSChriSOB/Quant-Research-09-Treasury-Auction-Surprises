@@ -1,0 +1,3 @@
+Timing rule,Rolling test events,OLS MAE (bp),Zero MAE (bp),Historical median MAE (bp)
+Forecast: first close strictly after archived record date,68,3.964,3.882,3.846
+"Forecast sensitivity: ≥7 calendar days after record date, next observed move",68,4.534,4.353,4.368

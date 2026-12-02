@@ -1,0 +1,10 @@
+{
+  "nominal.json": {
+    "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=auction_date:gte:2018-01-01,auction_date:lte:2025-12-31,original_security_term:eq:10-Year,security_type:eq:Note,inflation_index_security:eq:No&fields=auction_date,high_yield,bid_to_cover_ratio,security_term,original_security_term,security_type,inflation_index_security,record_date&sort=auction_date&page%5Bsize%5D=300",
+    "retrieval_sha256": "59f235bcd0ea77f70880bf98f8ad290bbe64663310c0bb6500d6ad60ffcbc256"
+  },
+  "DGS10.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2018-01-01&coed=2025-12-31",
+    "retrieval_sha256": "544329f719656cd6538bdca66cb0b62b8502e370697cd72ce5c5fd85c1cb3258"
+  }
+}

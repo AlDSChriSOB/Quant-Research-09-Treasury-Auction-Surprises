@@ -1,0 +1,23 @@
+{
+  "events": 98,
+  "median_record_delay_days": 6.0,
+  "descriptive_correlation": 0.532,
+  "descriptive_correlation_abs_surprise_le_10bp": 0.428,
+  "raw_data_shared": false,
+  "rows": [
+    [
+      "Forecast: first close strictly after archived record date",
+      68,
+      3.964,
+      3.882,
+      3.846
+    ],
+    [
+      "Forecast sensitivity: \u22657 calendar days after record date, next observed move",
+      68,
+      4.534,
+      4.353,
+      4.368
+    ]
+  ]
+}
